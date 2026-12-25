@@ -1,0 +1,6 @@
+﻿scenario,total_local_calls,feasible_parent_calls,infeasible_parent_calls,calls_with_moves,slot_differs_gt_1us,exceeds_old_bound_gt_1us,late_after_rebuild,feasible_and_J_improved,moved_entered_pop,moved_became_gen_best,moved_became_final_best,supp_calls_m_gt_0,supp_total_m,supp_calls_visited,supp_total_visited,supp_calls_moved,supp_total_moved,supp_moved_entered_pop,supp_moved_became_final_best,eligible_slots,triggered_updates,total_updates,final_any_local
+CyberShake_100,2040,1761,279,1761,1701,95,69,753,737,121,10,1761,15361,6,60,0,0,0,0,336,336,720,10
+WfC_Varloc_271,2040,2024,16,2024,1880,581,0,914,855,123,17,2024,17064,55,222,43,57,15,2,390,390,720,17
+AutonomousDriving_80,2040,1820,220,1820,1676,491,666,319,397,50,11,1820,13649,4,22,2,2,1,0,339,339,720,11
+DynamicStream_4WFs,2040,1637,403,1637,1605,730,710,418,360,55,15,1637,15467,0,0,0,0,0,0,318,318,720,15
+ALL,8160,7242,918,7242,6862,1897,1445,2404,2349,349,53,7242,61541,65,304,45,59,16,2,1383,1383,2880,53

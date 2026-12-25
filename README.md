@@ -102,15 +102,14 @@ python figures/draw_experiments.py
 
 ## Citation
 
-If you use this code or benchmark setup in your research, please cite:
+If you use this codebase or benchmark archive in your research, you may reference this repository as:
 
 ```bibtex
-@article{xue2026sadrl,
-  title   = {Slack-aware deep reinforcement learning for deadline-constrained workflow scheduling in cloud--edge systems},
-  author  = {Xue, Fei and Geng, Hengxiang},
-  journal = {Expert Systems},
-  year    = {2026},
-  note    = {Submitted manuscript; code and data available at https://github.com/Genhenx/SA-DRL}
+@misc{xue2026sadrl,
+  title        = {SA-DRL: Slack-aware deep reinforcement learning for deadline-constrained workflow scheduling in cloud--edge systems},
+  author       = {Xue, Fei and Geng, Hengxiang},
+  year         = {2026},
+  howpublished = {\url{https://github.com/Genhenx/SA-DRL}}
 }
 ```
 

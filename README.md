@@ -32,6 +32,8 @@ SA-DRL/
 │   └── revised_algorithms.py   # Audited baseline implementations (GATES/HOPS/ACT4JS) & controlled ablations
 ├── scripts/
 │   └── run_demo.py             # CLI runner for per-instance benchmarks across all six methods
+├── docs/
+│   └── EXTENDED_RESULTS.md     # Full per-workload mean ± SD tables (Tables E1–E5)
 ├── analysis/
 │   ├── records.json.gz         # Complete 30-seed experimental archive (all 24 scenarios, zero-shot, noise, ablations)
 │   ├── recompute.py            # Recomputes all reported means, ranks, Friedman/Holm, and Wilcoxon tests
